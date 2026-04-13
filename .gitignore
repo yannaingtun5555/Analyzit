@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+venv/
+.env
+
+# Jupyter (if you ever use it)
+.ipynb_checkpoints/

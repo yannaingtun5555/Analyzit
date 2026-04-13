@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Analyzit"
+version = "0.1.0"
+description = "A command-line toolkit for quick dataset analysis, cleaning, filtering, reporting, and visualization."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "YanNaing Htun" }
+]
+keywords = ["cli", "data-analysis", "pandas", "visualization", "reporting"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Utilities"
+]
+dependencies = [
+  "matplotlib>=3.7",
+  "openpyxl>=3.1",
+  "pandas>=2.0"
+]
+
+[project.scripts]
+analyzit = "Analyzit.main:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["Analyzit*"]
